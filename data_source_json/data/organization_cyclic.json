@@ -1,0 +1,2696 @@
+{
+  "Name": "Acme Technologies",
+  "Founded": "1998-05-12",
+  "Active": true,
+  "@id": "company",
+  "departments": [
+    {
+      "@id": "dept-1",
+      "company": "company",
+      "Name": "Engineering",
+      "Budget": 1350968.24,
+      "teams": [
+        {
+          "@id": "team-1-1",
+          "department": "dept-1",
+          "lead": "emp-1-1-1",
+          "Name": "Engineering Alpha",
+          "Floor": 1,
+          "members": [
+            {
+              "@id": "emp-1-1-1",
+              "team": "team-1-1",
+              "Name": "Teodora Markovic",
+              "Age": 36,
+              "Salary": 1611.64,
+              "Hired": "2011-11-24",
+              "Email": "teodora.markovic111@acme.example"
+            },
+            {
+              "@id": "emp-1-1-2",
+              "team": "team-1-1",
+              "manager": "emp-1-1-1",
+              "Name": "Jelena Popovic",
+              "Age": 49,
+              "Salary": 1062.09,
+              "Hired": "2010-04-08",
+              "Email": "jelena.popovic112@acme.example"
+            },
+            {
+              "@id": "emp-1-1-3",
+              "team": "team-1-1",
+              "manager": "emp-1-1-1",
+              "Name": "Ana Kovacevic",
+              "Age": 34,
+              "Salary": 4551.7,
+              "Hired": "2021-04-15",
+              "Email": "ana.kovacevic113@acme.example"
+            },
+            {
+              "@id": "emp-1-1-4",
+              "team": "team-1-1",
+              "manager": "emp-1-1-1",
+              "Name": "Teodora Jovanovic",
+              "Age": 32,
+              "Salary": 4460.51,
+              "Hired": "2018-05-05",
+              "Email": "teodora.jovanovic114@acme.example"
+            },
+            {
+              "@id": "emp-1-1-5",
+              "team": "team-1-1",
+              "manager": "emp-1-1-1",
+              "Name": "Milica Stojanovic",
+              "Age": 28,
+              "Salary": 1373.0,
+              "Hired": "2011-06-28",
+              "Email": "milica.stojanovic115@acme.example"
+            },
+            {
+              "@id": "emp-1-1-6",
+              "team": "team-1-1",
+              "manager": "emp-1-1-1",
+              "Name": "Filip Popovic",
+              "Age": 38,
+              "Salary": 5016.35,
+              "Hired": "2022-09-04",
+              "Email": "filip.popovic116@acme.example"
+            },
+            {
+              "@id": "emp-1-1-7",
+              "team": "team-1-1",
+              "manager": "emp-1-1-1",
+              "Name": "Maja Petrovic",
+              "Age": 57,
+              "Salary": 2395.21,
+              "Hired": "2019-10-07",
+              "Email": "maja.petrovic117@acme.example"
+            },
+            {
+              "@id": "emp-1-1-8",
+              "team": "team-1-1",
+              "manager": "emp-1-1-1",
+              "Name": "Jelena Jovanovic",
+              "Age": 36,
+              "Salary": 4842.65,
+              "Hired": "2010-04-28",
+              "Email": "jelena.jovanovic118@acme.example"
+            }
+          ]
+        },
+        {
+          "@id": "team-1-2",
+          "department": "dept-1",
+          "lead": "emp-1-2-1",
+          "Name": "Engineering Beta",
+          "Floor": 2,
+          "members": [
+            {
+              "@id": "emp-1-2-1",
+              "team": "team-1-2",
+              "Name": "Maja Djordjevic",
+              "Age": 51,
+              "Salary": 4141.99,
+              "Hired": "2019-03-12",
+              "Email": "maja.djordjevic121@acme.example"
+            },
+            {
+              "@id": "emp-1-2-2",
+              "team": "team-1-2",
+              "manager": "emp-1-2-1",
+              "Name": "Filip Markovic",
+              "Age": 39,
+              "Salary": 4479.28,
+              "Hired": "2010-10-21",
+              "Email": "filip.markovic122@acme.example"
+            },
+            {
+              "@id": "emp-1-2-3",
+              "team": "team-1-2",
+              "manager": "emp-1-2-1",
+              "Name": "Stefan Kovacevic",
+              "Age": 37,
+              "Salary": 1733.35,
+              "Hired": "2020-05-21",
+              "Email": "stefan.kovacevic123@acme.example"
+            },
+            {
+              "@id": "emp-1-2-4",
+              "team": "team-1-2",
+              "manager": "emp-1-2-1",
+              "Name": "Luka Milenkovic",
+              "Age": 42,
+              "Salary": 5198.54,
+              "Hired": "2009-04-27",
+              "Email": "luka.milenkovic124@acme.example"
+            },
+            {
+              "@id": "emp-1-2-5",
+              "team": "team-1-2",
+              "manager": "emp-1-2-1",
+              "Name": "Marko Stojanovic",
+              "Age": 47,
+              "Salary": 2265.48,
+              "Hired": "2014-10-23",
+              "Email": "marko.stojanovic125@acme.example"
+            },
+            {
+              "@id": "emp-1-2-6",
+              "team": "team-1-2",
+              "manager": "emp-1-2-1",
+              "Name": "Sara Markovic",
+              "Age": 53,
+              "Salary": 2917.72,
+              "Hired": "2022-03-09",
+              "Email": "sara.markovic126@acme.example"
+            },
+            {
+              "@id": "emp-1-2-7",
+              "team": "team-1-2",
+              "manager": "emp-1-2-1",
+              "Name": "Ivana Markovic",
+              "Age": 57,
+              "Salary": 3648.78,
+              "Hired": "2021-10-13",
+              "Email": "ivana.markovic127@acme.example"
+            },
+            {
+              "@id": "emp-1-2-8",
+              "team": "team-1-2",
+              "manager": "emp-1-2-1",
+              "Name": "Filip Markovic",
+              "Age": 30,
+              "Salary": 3498.58,
+              "Hired": "2010-01-28",
+              "Email": "filip.markovic128@acme.example"
+            }
+          ]
+        },
+        {
+          "@id": "team-1-3",
+          "department": "dept-1",
+          "lead": "emp-1-3-1",
+          "Name": "Engineering Gamma",
+          "Floor": 2,
+          "members": [
+            {
+              "@id": "emp-1-3-1",
+              "team": "team-1-3",
+              "Name": "Ivana Milenkovic",
+              "Age": 32,
+              "Salary": 4939.6,
+              "Hired": "2021-10-03",
+              "Email": "ivana.milenkovic131@acme.example"
+            },
+            {
+              "@id": "emp-1-3-2",
+              "team": "team-1-3",
+              "manager": "emp-1-3-1",
+              "Name": "Maja Ilic",
+              "Age": 60,
+              "Salary": 5980.22,
+              "Hired": "2024-05-18",
+              "Email": "maja.ilic132@acme.example"
+            },
+            {
+              "@id": "emp-1-3-3",
+              "team": "team-1-3",
+              "manager": "emp-1-3-1",
+              "Name": "Ana Milenkovic",
+              "Age": 29,
+              "Salary": 4376.72,
+              "Hired": "2016-11-11",
+              "Email": "ana.milenkovic133@acme.example"
+            },
+            {
+              "@id": "emp-1-3-4",
+              "team": "team-1-3",
+              "manager": "emp-1-3-1",
+              "Name": "Nikola Djordjevic",
+              "Age": 49,
+              "Salary": 1706.6,
+              "Hired": "2008-12-24",
+              "Email": "nikola.djordjevic134@acme.example"
+            },
+            {
+              "@id": "emp-1-3-5",
+              "team": "team-1-3",
+              "manager": "emp-1-3-1",
+              "Name": "Teodora Kovacevic",
+              "Age": 33,
+              "Salary": 3489.18,
+              "Hired": "2011-11-10",
+              "Email": "teodora.kovacevic135@acme.example"
+            },
+            {
+              "@id": "emp-1-3-6",
+              "team": "team-1-3",
+              "manager": "emp-1-3-1",
+              "Name": "Milica Nikolic",
+              "Age": 45,
+              "Salary": 4788.81,
+              "Hired": "2024-01-20",
+              "Email": "milica.nikolic136@acme.example"
+            },
+            {
+              "@id": "emp-1-3-7",
+              "team": "team-1-3",
+              "manager": "emp-1-3-1",
+              "Name": "Sara Pavlovic",
+              "Age": 23,
+              "Salary": 1470.53,
+              "Hired": "2019-05-08",
+              "Email": "sara.pavlovic137@acme.example"
+            },
+            {
+              "@id": "emp-1-3-8",
+              "team": "team-1-3",
+              "manager": "emp-1-3-1",
+              "Name": "Marko Markovic",
+              "Age": 58,
+              "Salary": 5729.44,
+              "Hired": "2010-12-16",
+              "Email": "marko.markovic138@acme.example"
+            }
+          ]
+        },
+        {
+          "@id": "team-1-4",
+          "department": "dept-1",
+          "lead": "emp-1-4-1",
+          "Name": "Engineering Delta",
+          "Floor": 2,
+          "members": [
+            {
+              "@id": "emp-1-4-1",
+              "team": "team-1-4",
+              "Name": "Ivana Nikolic",
+              "Age": 52,
+              "Salary": 5728.93,
+              "Hired": "2013-05-17",
+              "Email": "ivana.nikolic141@acme.example"
+            },
+            {
+              "@id": "emp-1-4-2",
+              "team": "team-1-4",
+              "manager": "emp-1-4-1",
+              "Name": "Vuk Markovic",
+              "Age": 56,
+              "Salary": 4751.85,
+              "Hired": "2014-12-10",
+              "Email": "vuk.markovic142@acme.example"
+            },
+            {
+              "@id": "emp-1-4-3",
+              "team": "team-1-4",
+              "manager": "emp-1-4-1",
+              "Name": "Maja Milenkovic",
+              "Age": 45,
+              "Salary": 3134.31,
+              "Hired": "2024-08-04",
+              "Email": "maja.milenkovic143@acme.example"
+            },
+            {
+              "@id": "emp-1-4-4",
+              "team": "team-1-4",
+              "manager": "emp-1-4-1",
+              "Name": "Luka Markovic",
+              "Age": 26,
+              "Salary": 2624.24,
+              "Hired": "2015-10-08",
+              "Email": "luka.markovic144@acme.example"
+            },
+            {
+              "@id": "emp-1-4-5",
+              "team": "team-1-4",
+              "manager": "emp-1-4-1",
+              "Name": "Ana Petrovic",
+              "Age": 25,
+              "Salary": 2067.6,
+              "Hired": "2009-06-03",
+              "Email": "ana.petrovic145@acme.example"
+            },
+            {
+              "@id": "emp-1-4-6",
+              "team": "team-1-4",
+              "manager": "emp-1-4-1",
+              "Name": "Luka Djordjevic",
+              "Age": 53,
+              "Salary": 1992.61,
+              "Hired": "2012-12-19",
+              "Email": "luka.djordjevic146@acme.example"
+            },
+            {
+              "@id": "emp-1-4-7",
+              "team": "team-1-4",
+              "manager": "emp-1-4-1",
+              "Name": "Danilo Markovic",
+              "Age": 52,
+              "Salary": 5018.23,
+              "Hired": "2014-02-04",
+              "Email": "danilo.markovic147@acme.example"
+            },
+            {
+              "@id": "emp-1-4-8",
+              "team": "team-1-4",
+              "manager": "emp-1-4-1",
+              "Name": "Vuk Stojanovic",
+              "Age": 49,
+              "Salary": 2996.62,
+              "Hired": "2009-11-21",
+              "Email": "vuk.stojanovic148@acme.example"
+            }
+          ]
+        },
+        {
+          "@id": "team-1-5",
+          "department": "dept-1",
+          "lead": "emp-1-5-1",
+          "Name": "Engineering Epsilon",
+          "Floor": 2,
+          "members": [
+            {
+              "@id": "emp-1-5-1",
+              "team": "team-1-5",
+              "Name": "Marko Ilic",
+              "Age": 43,
+              "Salary": 4983.02,
+              "Hired": "2011-04-07",
+              "Email": "marko.ilic151@acme.example"
+            },
+            {
+              "@id": "emp-1-5-2",
+              "team": "team-1-5",
+              "manager": "emp-1-5-1",
+              "Name": "Milica Kovacevic",
+              "Age": 50,
+              "Salary": 1614.93,
+              "Hired": "2013-05-15",
+              "Email": "milica.kovacevic152@acme.example"
+            },
+            {
+              "@id": "emp-1-5-3",
+              "team": "team-1-5",
+              "manager": "emp-1-5-1",
+              "Name": "Luka Petrovic",
+              "Age": 50,
+              "Salary": 5020.91,
+              "Hired": "2011-01-21",
+              "Email": "luka.petrovic153@acme.example"
+            },
+            {
+              "@id": "emp-1-5-4",
+              "team": "team-1-5",
+              "manager": "emp-1-5-1",
+              "Name": "Ana Petrovic",
+              "Age": 37,
+              "Salary": 1748.19,
+              "Hired": "2023-08-07",
+              "Email": "ana.petrovic154@acme.example"
+            },
+            {
+              "@id": "emp-1-5-5",
+              "team": "team-1-5",
+              "manager": "emp-1-5-1",
+              "Name": "Maja Jovanovic",
+              "Age": 32,
+              "Salary": 2832.76,
+              "Hired": "2020-05-26",
+              "Email": "maja.jovanovic155@acme.example"
+            },
+            {
+              "@id": "emp-1-5-6",
+              "team": "team-1-5",
+              "manager": "emp-1-5-1",
+              "Name": "Katarina Djordjevic",
+              "Age": 49,
+              "Salary": 4452.62,
+              "Hired": "2023-03-07",
+              "Email": "katarina.djordjevic156@acme.example"
+            },
+            {
+              "@id": "emp-1-5-7",
+              "team": "team-1-5",
+              "manager": "emp-1-5-1",
+              "Name": "Petar Markovic",
+              "Age": 25,
+              "Salary": 3853.82,
+              "Hired": "2009-12-11",
+              "Email": "petar.markovic157@acme.example"
+            },
+            {
+              "@id": "emp-1-5-8",
+              "team": "team-1-5",
+              "manager": "emp-1-5-1",
+              "Name": "Marko Jovanovic",
+              "Age": 59,
+              "Salary": 3331.62,
+              "Hired": "2024-03-02",
+              "Email": "marko.jovanovic158@acme.example"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "@id": "dept-2",
+      "company": "company",
+      "Name": "Sales",
+      "Budget": 1929402.03,
+      "teams": [
+        {
+          "@id": "team-2-1",
+          "department": "dept-2",
+          "lead": "emp-2-1-1",
+          "Name": "Sales Alpha",
+          "Floor": 2,
+          "members": [
+            {
+              "@id": "emp-2-1-1",
+              "team": "team-2-1",
+              "Name": "Stefan Petrovic",
+              "Age": 60,
+              "Salary": 1246.6,
+              "Hired": "2015-07-04",
+              "Email": "stefan.petrovic211@acme.example"
+            },
+            {
+              "@id": "emp-2-1-2",
+              "team": "team-2-1",
+              "manager": "emp-2-1-1",
+              "Name": "Luka Popovic",
+              "Age": 60,
+              "Salary": 1102.68,
+              "Hired": "2010-07-22",
+              "Email": "luka.popovic212@acme.example"
+            },
+            {
+              "@id": "emp-2-1-3",
+              "team": "team-2-1",
+              "manager": "emp-2-1-1",
+              "Name": "Sara Djordjevic",
+              "Age": 35,
+              "Salary": 4315.6,
+              "Hired": "2018-04-09",
+              "Email": "sara.djordjevic213@acme.example"
+            },
+            {
+              "@id": "emp-2-1-4",
+              "team": "team-2-1",
+              "manager": "emp-2-1-1",
+              "Name": "Maja Nikolic",
+              "Age": 41,
+              "Salary": 3231.85,
+              "Hired": "2010-01-15",
+              "Email": "maja.nikolic214@acme.example"
+            },
+            {
+              "@id": "emp-2-1-5",
+              "team": "team-2-1",
+              "manager": "emp-2-1-1",
+              "Name": "Nikola Petrovic",
+              "Age": 56,
+              "Salary": 1987.09,
+              "Hired": "2016-03-12",
+              "Email": "nikola.petrovic215@acme.example"
+            },
+            {
+              "@id": "emp-2-1-6",
+              "team": "team-2-1",
+              "manager": "emp-2-1-1",
+              "Name": "Jelena Markovic",
+              "Age": 45,
+              "Salary": 2353.44,
+              "Hired": "2022-09-23",
+              "Email": "jelena.markovic216@acme.example"
+            },
+            {
+              "@id": "emp-2-1-7",
+              "team": "team-2-1",
+              "manager": "emp-2-1-1",
+              "Name": "Petar Popovic",
+              "Age": 55,
+              "Salary": 939.9,
+              "Hired": "2017-11-04",
+              "Email": "petar.popovic217@acme.example"
+            },
+            {
+              "@id": "emp-2-1-8",
+              "team": "team-2-1",
+              "manager": "emp-2-1-1",
+              "Name": "Ivana Djordjevic",
+              "Age": 29,
+              "Salary": 5437.53,
+              "Hired": "2012-05-10",
+              "Email": "ivana.djordjevic218@acme.example"
+            }
+          ]
+        },
+        {
+          "@id": "team-2-2",
+          "department": "dept-2",
+          "lead": "emp-2-2-1",
+          "Name": "Sales Beta",
+          "Floor": 4,
+          "members": [
+            {
+              "@id": "emp-2-2-1",
+              "team": "team-2-2",
+              "Name": "Sara Markovic",
+              "Age": 38,
+              "Salary": 3477.59,
+              "Hired": "2016-01-03",
+              "Email": "sara.markovic221@acme.example"
+            },
+            {
+              "@id": "emp-2-2-2",
+              "team": "team-2-2",
+              "manager": "emp-2-2-1",
+              "Name": "Vuk Djordjevic",
+              "Age": 24,
+              "Salary": 918.08,
+              "Hired": "2012-11-09",
+              "Email": "vuk.djordjevic222@acme.example"
+            },
+            {
+              "@id": "emp-2-2-3",
+              "team": "team-2-2",
+              "manager": "emp-2-2-1",
+              "Name": "Stefan Savic",
+              "Age": 50,
+              "Salary": 3713.57,
+              "Hired": "2021-09-01",
+              "Email": "stefan.savic223@acme.example"
+            },
+            {
+              "@id": "emp-2-2-4",
+              "team": "team-2-2",
+              "manager": "emp-2-2-1",
+              "Name": "Nikola Petrovic",
+              "Age": 31,
+              "Salary": 3682.51,
+              "Hired": "2019-10-18",
+              "Email": "nikola.petrovic224@acme.example"
+            },
+            {
+              "@id": "emp-2-2-5",
+              "team": "team-2-2",
+              "manager": "emp-2-2-1",
+              "Name": "Ivana Ilic",
+              "Age": 30,
+              "Salary": 1113.33,
+              "Hired": "2019-01-12",
+              "Email": "ivana.ilic225@acme.example"
+            },
+            {
+              "@id": "emp-2-2-6",
+              "team": "team-2-2",
+              "manager": "emp-2-2-1",
+              "Name": "Milica Milenkovic",
+              "Age": 37,
+              "Salary": 4301.36,
+              "Hired": "2019-09-28",
+              "Email": "milica.milenkovic226@acme.example"
+            },
+            {
+              "@id": "emp-2-2-7",
+              "team": "team-2-2",
+              "manager": "emp-2-2-1",
+              "Name": "Vuk Popovic",
+              "Age": 31,
+              "Salary": 5621.4,
+              "Hired": "2015-03-26",
+              "Email": "vuk.popovic227@acme.example"
+            },
+            {
+              "@id": "emp-2-2-8",
+              "team": "team-2-2",
+              "manager": "emp-2-2-1",
+              "Name": "Stefan Ilic",
+              "Age": 23,
+              "Salary": 1814.74,
+              "Hired": "2018-07-26",
+              "Email": "stefan.ilic228@acme.example"
+            }
+          ]
+        },
+        {
+          "@id": "team-2-3",
+          "department": "dept-2",
+          "lead": "emp-2-3-1",
+          "Name": "Sales Gamma",
+          "Floor": 4,
+          "members": [
+            {
+              "@id": "emp-2-3-1",
+              "team": "team-2-3",
+              "Name": "Teodora Nikolic",
+              "Age": 28,
+              "Salary": 2850.96,
+              "Hired": "2009-08-08",
+              "Email": "teodora.nikolic231@acme.example"
+            },
+            {
+              "@id": "emp-2-3-2",
+              "team": "team-2-3",
+              "manager": "emp-2-3-1",
+              "Name": "Milica Pavlovic",
+              "Age": 44,
+              "Salary": 2456.47,
+              "Hired": "2015-04-01",
+              "Email": "milica.pavlovic232@acme.example"
+            },
+            {
+              "@id": "emp-2-3-3",
+              "team": "team-2-3",
+              "manager": "emp-2-3-1",
+              "Name": "Milica Ilic",
+              "Age": 43,
+              "Salary": 2320.88,
+              "Hired": "2010-05-12",
+              "Email": "milica.ilic233@acme.example"
+            },
+            {
+              "@id": "emp-2-3-4",
+              "team": "team-2-3",
+              "manager": "emp-2-3-1",
+              "Name": "Maja Milenkovic",
+              "Age": 56,
+              "Salary": 2588.86,
+              "Hired": "2008-02-09",
+              "Email": "maja.milenkovic234@acme.example"
+            },
+            {
+              "@id": "emp-2-3-5",
+              "team": "team-2-3",
+              "manager": "emp-2-3-1",
+              "Name": "Stefan Popovic",
+              "Age": 38,
+              "Salary": 1095.11,
+              "Hired": "2021-06-24",
+              "Email": "stefan.popovic235@acme.example"
+            },
+            {
+              "@id": "emp-2-3-6",
+              "team": "team-2-3",
+              "manager": "emp-2-3-1",
+              "Name": "Sara Ilic",
+              "Age": 60,
+              "Salary": 5919.6,
+              "Hired": "2011-07-19",
+              "Email": "sara.ilic236@acme.example"
+            },
+            {
+              "@id": "emp-2-3-7",
+              "team": "team-2-3",
+              "manager": "emp-2-3-1",
+              "Name": "Milica Djordjevic",
+              "Age": 24,
+              "Salary": 4514.8,
+              "Hired": "2008-09-26",
+              "Email": "milica.djordjevic237@acme.example"
+            },
+            {
+              "@id": "emp-2-3-8",
+              "team": "team-2-3",
+              "manager": "emp-2-3-1",
+              "Name": "Milica Stojanovic",
+              "Age": 49,
+              "Salary": 1256.87,
+              "Hired": "2018-10-11",
+              "Email": "milica.stojanovic238@acme.example"
+            }
+          ]
+        },
+        {
+          "@id": "team-2-4",
+          "department": "dept-2",
+          "lead": "emp-2-4-1",
+          "Name": "Sales Delta",
+          "Floor": 2,
+          "members": [
+            {
+              "@id": "emp-2-4-1",
+              "team": "team-2-4",
+              "Name": "Petar Kovacevic",
+              "Age": 41,
+              "Salary": 4301.15,
+              "Hired": "2018-07-23",
+              "Email": "petar.kovacevic241@acme.example"
+            },
+            {
+              "@id": "emp-2-4-2",
+              "team": "team-2-4",
+              "manager": "emp-2-4-1",
+              "Name": "Petar Kovacevic",
+              "Age": 30,
+              "Salary": 1878.38,
+              "Hired": "2020-11-24",
+              "Email": "petar.kovacevic242@acme.example"
+            },
+            {
+              "@id": "emp-2-4-3",
+              "team": "team-2-4",
+              "manager": "emp-2-4-1",
+              "Name": "Stefan Popovic",
+              "Age": 58,
+              "Salary": 2434.84,
+              "Hired": "2008-05-10",
+              "Email": "stefan.popovic243@acme.example"
+            },
+            {
+              "@id": "emp-2-4-4",
+              "team": "team-2-4",
+              "manager": "emp-2-4-1",
+              "Name": "Milica Ilic",
+              "Age": 59,
+              "Salary": 3993.97,
+              "Hired": "2018-08-15",
+              "Email": "milica.ilic244@acme.example"
+            },
+            {
+              "@id": "emp-2-4-5",
+              "team": "team-2-4",
+              "manager": "emp-2-4-1",
+              "Name": "Katarina Milenkovic",
+              "Age": 35,
+              "Salary": 3506.99,
+              "Hired": "2013-11-03",
+              "Email": "katarina.milenkovic245@acme.example"
+            },
+            {
+              "@id": "emp-2-4-6",
+              "team": "team-2-4",
+              "manager": "emp-2-4-1",
+              "Name": "Petar Kovacevic",
+              "Age": 43,
+              "Salary": 1376.27,
+              "Hired": "2015-11-10",
+              "Email": "petar.kovacevic246@acme.example"
+            },
+            {
+              "@id": "emp-2-4-7",
+              "team": "team-2-4",
+              "manager": "emp-2-4-1",
+              "Name": "Luka Markovic",
+              "Age": 31,
+              "Salary": 1024.57,
+              "Hired": "2015-08-20",
+              "Email": "luka.markovic247@acme.example"
+            },
+            {
+              "@id": "emp-2-4-8",
+              "team": "team-2-4",
+              "manager": "emp-2-4-1",
+              "Name": "Jelena Pavlovic",
+              "Age": 48,
+              "Salary": 5419.3,
+              "Hired": "2014-12-23",
+              "Email": "jelena.pavlovic248@acme.example"
+            }
+          ]
+        },
+        {
+          "@id": "team-2-5",
+          "department": "dept-2",
+          "lead": "emp-2-5-1",
+          "Name": "Sales Epsilon",
+          "Floor": 7,
+          "members": [
+            {
+              "@id": "emp-2-5-1",
+              "team": "team-2-5",
+              "Name": "Danilo Ilic",
+              "Age": 37,
+              "Salary": 1652.61,
+              "Hired": "2008-02-25",
+              "Email": "danilo.ilic251@acme.example"
+            },
+            {
+              "@id": "emp-2-5-2",
+              "team": "team-2-5",
+              "manager": "emp-2-5-1",
+              "Name": "Vuk Markovic",
+              "Age": 33,
+              "Salary": 5000.96,
+              "Hired": "2024-08-02",
+              "Email": "vuk.markovic252@acme.example"
+            },
+            {
+              "@id": "emp-2-5-3",
+              "team": "team-2-5",
+              "manager": "emp-2-5-1",
+              "Name": "Luka Petrovic",
+              "Age": 51,
+              "Salary": 1580.03,
+              "Hired": "2022-11-17",
+              "Email": "luka.petrovic253@acme.example"
+            },
+            {
+              "@id": "emp-2-5-4",
+              "team": "team-2-5",
+              "manager": "emp-2-5-1",
+              "Name": "Sara Pavlovic",
+              "Age": 54,
+              "Salary": 3076.38,
+              "Hired": "2022-03-24",
+              "Email": "sara.pavlovic254@acme.example"
+            },
+            {
+              "@id": "emp-2-5-5",
+              "team": "team-2-5",
+              "manager": "emp-2-5-1",
+              "Name": "Danilo Pavlovic",
+              "Age": 38,
+              "Salary": 4734.06,
+              "Hired": "2016-09-16",
+              "Email": "danilo.pavlovic255@acme.example"
+            },
+            {
+              "@id": "emp-2-5-6",
+              "team": "team-2-5",
+              "manager": "emp-2-5-1",
+              "Name": "Luka Djordjevic",
+              "Age": 50,
+              "Salary": 1295.17,
+              "Hired": "2017-04-09",
+              "Email": "luka.djordjevic256@acme.example"
+            },
+            {
+              "@id": "emp-2-5-7",
+              "team": "team-2-5",
+              "manager": "emp-2-5-1",
+              "Name": "Sara Stojanovic",
+              "Age": 56,
+              "Salary": 1310.95,
+              "Hired": "2012-04-13",
+              "Email": "sara.stojanovic257@acme.example"
+            },
+            {
+              "@id": "emp-2-5-8",
+              "team": "team-2-5",
+              "manager": "emp-2-5-1",
+              "Name": "Ivana Savic",
+              "Age": 35,
+              "Salary": 1227.57,
+              "Hired": "2021-06-18",
+              "Email": "ivana.savic258@acme.example"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "@id": "dept-3",
+      "company": "company",
+      "Name": "Marketing",
+      "Budget": 1038663.75,
+      "teams": [
+        {
+          "@id": "team-3-1",
+          "department": "dept-3",
+          "lead": "emp-3-1-1",
+          "Name": "Marketing Alpha",
+          "Floor": 1,
+          "members": [
+            {
+              "@id": "emp-3-1-1",
+              "team": "team-3-1",
+              "Name": "Milica Ilic",
+              "Age": 46,
+              "Salary": 5514.68,
+              "Hired": "2008-10-13",
+              "Email": "milica.ilic311@acme.example"
+            },
+            {
+              "@id": "emp-3-1-2",
+              "team": "team-3-1",
+              "manager": "emp-3-1-1",
+              "Name": "Danilo Jovanovic",
+              "Age": 44,
+              "Salary": 2422.92,
+              "Hired": "2020-07-18",
+              "Email": "danilo.jovanovic312@acme.example"
+            },
+            {
+              "@id": "emp-3-1-3",
+              "team": "team-3-1",
+              "manager": "emp-3-1-1",
+              "Name": "Luka Pavlovic",
+              "Age": 36,
+              "Salary": 2291.97,
+              "Hired": "2023-01-13",
+              "Email": "luka.pavlovic313@acme.example"
+            },
+            {
+              "@id": "emp-3-1-4",
+              "team": "team-3-1",
+              "manager": "emp-3-1-1",
+              "Name": "Sara Milenkovic",
+              "Age": 47,
+              "Salary": 4593.33,
+              "Hired": "2022-03-20",
+              "Email": "sara.milenkovic314@acme.example"
+            },
+            {
+              "@id": "emp-3-1-5",
+              "team": "team-3-1",
+              "manager": "emp-3-1-1",
+              "Name": "Ana Ilic",
+              "Age": 59,
+              "Salary": 3778.4,
+              "Hired": "2008-02-21",
+              "Email": "ana.ilic315@acme.example"
+            },
+            {
+              "@id": "emp-3-1-6",
+              "team": "team-3-1",
+              "manager": "emp-3-1-1",
+              "Name": "Vuk Nikolic",
+              "Age": 51,
+              "Salary": 1826.82,
+              "Hired": "2016-07-11",
+              "Email": "vuk.nikolic316@acme.example"
+            },
+            {
+              "@id": "emp-3-1-7",
+              "team": "team-3-1",
+              "manager": "emp-3-1-1",
+              "Name": "Milica Pavlovic",
+              "Age": 42,
+              "Salary": 2621.25,
+              "Hired": "2020-05-25",
+              "Email": "milica.pavlovic317@acme.example"
+            },
+            {
+              "@id": "emp-3-1-8",
+              "team": "team-3-1",
+              "manager": "emp-3-1-1",
+              "Name": "Vuk Djordjevic",
+              "Age": 27,
+              "Salary": 3298.56,
+              "Hired": "2009-06-08",
+              "Email": "vuk.djordjevic318@acme.example"
+            }
+          ]
+        },
+        {
+          "@id": "team-3-2",
+          "department": "dept-3",
+          "lead": "emp-3-2-1",
+          "Name": "Marketing Beta",
+          "Floor": 2,
+          "members": [
+            {
+              "@id": "emp-3-2-1",
+              "team": "team-3-2",
+              "Name": "Marko Jovanovic",
+              "Age": 37,
+              "Salary": 1916.74,
+              "Hired": "2008-10-05",
+              "Email": "marko.jovanovic321@acme.example"
+            },
+            {
+              "@id": "emp-3-2-2",
+              "team": "team-3-2",
+              "manager": "emp-3-2-1",
+              "Name": "Luka Nikolic",
+              "Age": 52,
+              "Salary": 4314.24,
+              "Hired": "2014-08-23",
+              "Email": "luka.nikolic322@acme.example"
+            },
+            {
+              "@id": "emp-3-2-3",
+              "team": "team-3-2",
+              "manager": "emp-3-2-1",
+              "Name": "Teodora Stojanovic",
+              "Age": 32,
+              "Salary": 3990.05,
+              "Hired": "2011-03-10",
+              "Email": "teodora.stojanovic323@acme.example"
+            },
+            {
+              "@id": "emp-3-2-4",
+              "team": "team-3-2",
+              "manager": "emp-3-2-1",
+              "Name": "Nikola Popovic",
+              "Age": 23,
+              "Salary": 5637.32,
+              "Hired": "2020-07-23",
+              "Email": "nikola.popovic324@acme.example"
+            },
+            {
+              "@id": "emp-3-2-5",
+              "team": "team-3-2",
+              "manager": "emp-3-2-1",
+              "Name": "Milica Petrovic",
+              "Age": 59,
+              "Salary": 4422.13,
+              "Hired": "2015-02-23",
+              "Email": "milica.petrovic325@acme.example"
+            },
+            {
+              "@id": "emp-3-2-6",
+              "team": "team-3-2",
+              "manager": "emp-3-2-1",
+              "Name": "Petar Milenkovic",
+              "Age": 60,
+              "Salary": 5008.19,
+              "Hired": "2009-06-18",
+              "Email": "petar.milenkovic326@acme.example"
+            },
+            {
+              "@id": "emp-3-2-7",
+              "team": "team-3-2",
+              "manager": "emp-3-2-1",
+              "Name": "Vuk Milenkovic",
+              "Age": 45,
+              "Salary": 1251.68,
+              "Hired": "2018-01-28",
+              "Email": "vuk.milenkovic327@acme.example"
+            },
+            {
+              "@id": "emp-3-2-8",
+              "team": "team-3-2",
+              "manager": "emp-3-2-1",
+              "Name": "Vuk Pavlovic",
+              "Age": 28,
+              "Salary": 3110.97,
+              "Hired": "2019-11-27",
+              "Email": "vuk.pavlovic328@acme.example"
+            }
+          ]
+        },
+        {
+          "@id": "team-3-3",
+          "department": "dept-3",
+          "lead": "emp-3-3-1",
+          "Name": "Marketing Gamma",
+          "Floor": 8,
+          "members": [
+            {
+              "@id": "emp-3-3-1",
+              "team": "team-3-3",
+              "Name": "Ivana Ilic",
+              "Age": 33,
+              "Salary": 4642.36,
+              "Hired": "2016-10-26",
+              "Email": "ivana.ilic331@acme.example"
+            },
+            {
+              "@id": "emp-3-3-2",
+              "team": "team-3-3",
+              "manager": "emp-3-3-1",
+              "Name": "Danilo Pavlovic",
+              "Age": 49,
+              "Salary": 5111.25,
+              "Hired": "2016-06-28",
+              "Email": "danilo.pavlovic332@acme.example"
+            },
+            {
+              "@id": "emp-3-3-3",
+              "team": "team-3-3",
+              "manager": "emp-3-3-1",
+              "Name": "Luka Petrovic",
+              "Age": 39,
+              "Salary": 5396.32,
+              "Hired": "2015-08-19",
+              "Email": "luka.petrovic333@acme.example"
+            },
+            {
+              "@id": "emp-3-3-4",
+              "team": "team-3-3",
+              "manager": "emp-3-3-1",
+              "Name": "Maja Stojanovic",
+              "Age": 23,
+              "Salary": 3420.96,
+              "Hired": "2018-03-16",
+              "Email": "maja.stojanovic334@acme.example"
+            },
+            {
+              "@id": "emp-3-3-5",
+              "team": "team-3-3",
+              "manager": "emp-3-3-1",
+              "Name": "Milica Stojanovic",
+              "Age": 38,
+              "Salary": 2635.73,
+              "Hired": "2016-09-01",
+              "Email": "milica.stojanovic335@acme.example"
+            },
+            {
+              "@id": "emp-3-3-6",
+              "team": "team-3-3",
+              "manager": "emp-3-3-1",
+              "Name": "Milica Petrovic",
+              "Age": 37,
+              "Salary": 4572.38,
+              "Hired": "2023-09-25",
+              "Email": "milica.petrovic336@acme.example"
+            },
+            {
+              "@id": "emp-3-3-7",
+              "team": "team-3-3",
+              "manager": "emp-3-3-1",
+              "Name": "Luka Savic",
+              "Age": 52,
+              "Salary": 4194.1,
+              "Hired": "2023-08-26",
+              "Email": "luka.savic337@acme.example"
+            },
+            {
+              "@id": "emp-3-3-8",
+              "team": "team-3-3",
+              "manager": "emp-3-3-1",
+              "Name": "Ana Petrovic",
+              "Age": 40,
+              "Salary": 2030.14,
+              "Hired": "2015-05-22",
+              "Email": "ana.petrovic338@acme.example"
+            }
+          ]
+        },
+        {
+          "@id": "team-3-4",
+          "department": "dept-3",
+          "lead": "emp-3-4-1",
+          "Name": "Marketing Delta",
+          "Floor": 6,
+          "members": [
+            {
+              "@id": "emp-3-4-1",
+              "team": "team-3-4",
+              "Name": "Danilo Kovacevic",
+              "Age": 55,
+              "Salary": 2653.16,
+              "Hired": "2018-06-23",
+              "Email": "danilo.kovacevic341@acme.example"
+            },
+            {
+              "@id": "emp-3-4-2",
+              "team": "team-3-4",
+              "manager": "emp-3-4-1",
+              "Name": "Katarina Djordjevic",
+              "Age": 41,
+              "Salary": 2182.16,
+              "Hired": "2011-12-07",
+              "Email": "katarina.djordjevic342@acme.example"
+            },
+            {
+              "@id": "emp-3-4-3",
+              "team": "team-3-4",
+              "manager": "emp-3-4-1",
+              "Name": "Sara Petrovic",
+              "Age": 56,
+              "Salary": 5749.48,
+              "Hired": "2013-04-07",
+              "Email": "sara.petrovic343@acme.example"
+            },
+            {
+              "@id": "emp-3-4-4",
+              "team": "team-3-4",
+              "manager": "emp-3-4-1",
+              "Name": "Danilo Djordjevic",
+              "Age": 59,
+              "Salary": 5880.7,
+              "Hired": "2024-10-10",
+              "Email": "danilo.djordjevic344@acme.example"
+            },
+            {
+              "@id": "emp-3-4-5",
+              "team": "team-3-4",
+              "manager": "emp-3-4-1",
+              "Name": "Nikola Markovic",
+              "Age": 40,
+              "Salary": 2060.16,
+              "Hired": "2013-05-01",
+              "Email": "nikola.markovic345@acme.example"
+            },
+            {
+              "@id": "emp-3-4-6",
+              "team": "team-3-4",
+              "manager": "emp-3-4-1",
+              "Name": "Ivana Djordjevic",
+              "Age": 24,
+              "Salary": 5868.9,
+              "Hired": "2017-12-05",
+              "Email": "ivana.djordjevic346@acme.example"
+            },
+            {
+              "@id": "emp-3-4-7",
+              "team": "team-3-4",
+              "manager": "emp-3-4-1",
+              "Name": "Danilo Petrovic",
+              "Age": 22,
+              "Salary": 3827.73,
+              "Hired": "2023-08-15",
+              "Email": "danilo.petrovic347@acme.example"
+            },
+            {
+              "@id": "emp-3-4-8",
+              "team": "team-3-4",
+              "manager": "emp-3-4-1",
+              "Name": "Sara Nikolic",
+              "Age": 25,
+              "Salary": 2187.64,
+              "Hired": "2023-02-27",
+              "Email": "sara.nikolic348@acme.example"
+            }
+          ]
+        },
+        {
+          "@id": "team-3-5",
+          "department": "dept-3",
+          "lead": "emp-3-5-1",
+          "Name": "Marketing Epsilon",
+          "Floor": 2,
+          "members": [
+            {
+              "@id": "emp-3-5-1",
+              "team": "team-3-5",
+              "Name": "Maja Pavlovic",
+              "Age": 26,
+              "Salary": 3842.81,
+              "Hired": "2009-03-05",
+              "Email": "maja.pavlovic351@acme.example"
+            },
+            {
+              "@id": "emp-3-5-2",
+              "team": "team-3-5",
+              "manager": "emp-3-5-1",
+              "Name": "Petar Petrovic",
+              "Age": 37,
+              "Salary": 1504.1,
+              "Hired": "2021-10-20",
+              "Email": "petar.petrovic352@acme.example"
+            },
+            {
+              "@id": "emp-3-5-3",
+              "team": "team-3-5",
+              "manager": "emp-3-5-1",
+              "Name": "Luka Kovacevic",
+              "Age": 46,
+              "Salary": 3197.62,
+              "Hired": "2022-05-28",
+              "Email": "luka.kovacevic353@acme.example"
+            },
+            {
+              "@id": "emp-3-5-4",
+              "team": "team-3-5",
+              "manager": "emp-3-5-1",
+              "Name": "Vuk Djordjevic",
+              "Age": 58,
+              "Salary": 4067.24,
+              "Hired": "2011-04-21",
+              "Email": "vuk.djordjevic354@acme.example"
+            },
+            {
+              "@id": "emp-3-5-5",
+              "team": "team-3-5",
+              "manager": "emp-3-5-1",
+              "Name": "Milica Djordjevic",
+              "Age": 27,
+              "Salary": 1700.99,
+              "Hired": "2013-09-03",
+              "Email": "milica.djordjevic355@acme.example"
+            },
+            {
+              "@id": "emp-3-5-6",
+              "team": "team-3-5",
+              "manager": "emp-3-5-1",
+              "Name": "Stefan Jovanovic",
+              "Age": 48,
+              "Salary": 3197.57,
+              "Hired": "2023-05-02",
+              "Email": "stefan.jovanovic356@acme.example"
+            },
+            {
+              "@id": "emp-3-5-7",
+              "team": "team-3-5",
+              "manager": "emp-3-5-1",
+              "Name": "Luka Djordjevic",
+              "Age": 40,
+              "Salary": 4485.24,
+              "Hired": "2022-02-22",
+              "Email": "luka.djordjevic357@acme.example"
+            },
+            {
+              "@id": "emp-3-5-8",
+              "team": "team-3-5",
+              "manager": "emp-3-5-1",
+              "Name": "Luka Djordjevic",
+              "Age": 59,
+              "Salary": 4272.03,
+              "Hired": "2014-07-04",
+              "Email": "luka.djordjevic358@acme.example"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "@id": "dept-4",
+      "company": "company",
+      "Name": "Finance",
+      "Budget": 1180212.28,
+      "teams": [
+        {
+          "@id": "team-4-1",
+          "department": "dept-4",
+          "lead": "emp-4-1-1",
+          "Name": "Finance Alpha",
+          "Floor": 3,
+          "members": [
+            {
+              "@id": "emp-4-1-1",
+              "team": "team-4-1",
+              "Name": "Teodora Nikolic",
+              "Age": 26,
+              "Salary": 1204.15,
+              "Hired": "2017-10-24",
+              "Email": "teodora.nikolic411@acme.example"
+            },
+            {
+              "@id": "emp-4-1-2",
+              "team": "team-4-1",
+              "manager": "emp-4-1-1",
+              "Name": "Petar Pavlovic",
+              "Age": 29,
+              "Salary": 3290.36,
+              "Hired": "2017-12-13",
+              "Email": "petar.pavlovic412@acme.example"
+            },
+            {
+              "@id": "emp-4-1-3",
+              "team": "team-4-1",
+              "manager": "emp-4-1-1",
+              "Name": "Teodora Kovacevic",
+              "Age": 56,
+              "Salary": 3418.36,
+              "Hired": "2010-10-02",
+              "Email": "teodora.kovacevic413@acme.example"
+            },
+            {
+              "@id": "emp-4-1-4",
+              "team": "team-4-1",
+              "manager": "emp-4-1-1",
+              "Name": "Vuk Savic",
+              "Age": 42,
+              "Salary": 3978.94,
+              "Hired": "2008-02-08",
+              "Email": "vuk.savic414@acme.example"
+            },
+            {
+              "@id": "emp-4-1-5",
+              "team": "team-4-1",
+              "manager": "emp-4-1-1",
+              "Name": "Ana Milenkovic",
+              "Age": 39,
+              "Salary": 3838.86,
+              "Hired": "2013-08-17",
+              "Email": "ana.milenkovic415@acme.example"
+            },
+            {
+              "@id": "emp-4-1-6",
+              "team": "team-4-1",
+              "manager": "emp-4-1-1",
+              "Name": "Katarina Djordjevic",
+              "Age": 33,
+              "Salary": 5984.42,
+              "Hired": "2021-11-27",
+              "Email": "katarina.djordjevic416@acme.example"
+            },
+            {
+              "@id": "emp-4-1-7",
+              "team": "team-4-1",
+              "manager": "emp-4-1-1",
+              "Name": "Danilo Petrovic",
+              "Age": 52,
+              "Salary": 2674.6,
+              "Hired": "2018-06-22",
+              "Email": "danilo.petrovic417@acme.example"
+            },
+            {
+              "@id": "emp-4-1-8",
+              "team": "team-4-1",
+              "manager": "emp-4-1-1",
+              "Name": "Nikola Nikolic",
+              "Age": 43,
+              "Salary": 2999.39,
+              "Hired": "2023-05-22",
+              "Email": "nikola.nikolic418@acme.example"
+            }
+          ]
+        },
+        {
+          "@id": "team-4-2",
+          "department": "dept-4",
+          "lead": "emp-4-2-1",
+          "Name": "Finance Beta",
+          "Floor": 7,
+          "members": [
+            {
+              "@id": "emp-4-2-1",
+              "team": "team-4-2",
+              "Name": "Marko Pavlovic",
+              "Age": 27,
+              "Salary": 2504.04,
+              "Hired": "2018-02-25",
+              "Email": "marko.pavlovic421@acme.example"
+            },
+            {
+              "@id": "emp-4-2-2",
+              "team": "team-4-2",
+              "manager": "emp-4-2-1",
+              "Name": "Maja Kovacevic",
+              "Age": 22,
+              "Salary": 4254.07,
+              "Hired": "2022-07-02",
+              "Email": "maja.kovacevic422@acme.example"
+            },
+            {
+              "@id": "emp-4-2-3",
+              "team": "team-4-2",
+              "manager": "emp-4-2-1",
+              "Name": "Milica Kovacevic",
+              "Age": 45,
+              "Salary": 4075.43,
+              "Hired": "2023-11-15",
+              "Email": "milica.kovacevic423@acme.example"
+            },
+            {
+              "@id": "emp-4-2-4",
+              "team": "team-4-2",
+              "manager": "emp-4-2-1",
+              "Name": "Marko Markovic",
+              "Age": 39,
+              "Salary": 3701.02,
+              "Hired": "2017-08-23",
+              "Email": "marko.markovic424@acme.example"
+            },
+            {
+              "@id": "emp-4-2-5",
+              "team": "team-4-2",
+              "manager": "emp-4-2-1",
+              "Name": "Danilo Petrovic",
+              "Age": 23,
+              "Salary": 5863.05,
+              "Hired": "2015-12-06",
+              "Email": "danilo.petrovic425@acme.example"
+            },
+            {
+              "@id": "emp-4-2-6",
+              "team": "team-4-2",
+              "manager": "emp-4-2-1",
+              "Name": "Petar Kovacevic",
+              "Age": 22,
+              "Salary": 3716.48,
+              "Hired": "2010-04-27",
+              "Email": "petar.kovacevic426@acme.example"
+            },
+            {
+              "@id": "emp-4-2-7",
+              "team": "team-4-2",
+              "manager": "emp-4-2-1",
+              "Name": "Nikola Pavlovic",
+              "Age": 29,
+              "Salary": 4203.32,
+              "Hired": "2012-08-23",
+              "Email": "nikola.pavlovic427@acme.example"
+            },
+            {
+              "@id": "emp-4-2-8",
+              "team": "team-4-2",
+              "manager": "emp-4-2-1",
+              "Name": "Petar Kovacevic",
+              "Age": 39,
+              "Salary": 3019.0,
+              "Hired": "2023-08-08",
+              "Email": "petar.kovacevic428@acme.example"
+            }
+          ]
+        },
+        {
+          "@id": "team-4-3",
+          "department": "dept-4",
+          "lead": "emp-4-3-1",
+          "Name": "Finance Gamma",
+          "Floor": 8,
+          "members": [
+            {
+              "@id": "emp-4-3-1",
+              "team": "team-4-3",
+              "Name": "Ivana Ilic",
+              "Age": 34,
+              "Salary": 5601.53,
+              "Hired": "2024-12-05",
+              "Email": "ivana.ilic431@acme.example"
+            },
+            {
+              "@id": "emp-4-3-2",
+              "team": "team-4-3",
+              "manager": "emp-4-3-1",
+              "Name": "Jelena Djordjevic",
+              "Age": 48,
+              "Salary": 2633.36,
+              "Hired": "2024-05-27",
+              "Email": "jelena.djordjevic432@acme.example"
+            },
+            {
+              "@id": "emp-4-3-3",
+              "team": "team-4-3",
+              "manager": "emp-4-3-1",
+              "Name": "Ana Djordjevic",
+              "Age": 41,
+              "Salary": 5171.13,
+              "Hired": "2023-03-15",
+              "Email": "ana.djordjevic433@acme.example"
+            },
+            {
+              "@id": "emp-4-3-4",
+              "team": "team-4-3",
+              "manager": "emp-4-3-1",
+              "Name": "Danilo Stojanovic",
+              "Age": 43,
+              "Salary": 3714.78,
+              "Hired": "2020-08-11",
+              "Email": "danilo.stojanovic434@acme.example"
+            },
+            {
+              "@id": "emp-4-3-5",
+              "team": "team-4-3",
+              "manager": "emp-4-3-1",
+              "Name": "Milica Savic",
+              "Age": 37,
+              "Salary": 3816.17,
+              "Hired": "2015-07-02",
+              "Email": "milica.savic435@acme.example"
+            },
+            {
+              "@id": "emp-4-3-6",
+              "team": "team-4-3",
+              "manager": "emp-4-3-1",
+              "Name": "Sara Savic",
+              "Age": 52,
+              "Salary": 4496.66,
+              "Hired": "2020-07-22",
+              "Email": "sara.savic436@acme.example"
+            },
+            {
+              "@id": "emp-4-3-7",
+              "team": "team-4-3",
+              "manager": "emp-4-3-1",
+              "Name": "Ivana Pavlovic",
+              "Age": 24,
+              "Salary": 1543.86,
+              "Hired": "2018-02-28",
+              "Email": "ivana.pavlovic437@acme.example"
+            },
+            {
+              "@id": "emp-4-3-8",
+              "team": "team-4-3",
+              "manager": "emp-4-3-1",
+              "Name": "Katarina Petrovic",
+              "Age": 55,
+              "Salary": 5543.25,
+              "Hired": "2008-12-05",
+              "Email": "katarina.petrovic438@acme.example"
+            }
+          ]
+        },
+        {
+          "@id": "team-4-4",
+          "department": "dept-4",
+          "lead": "emp-4-4-1",
+          "Name": "Finance Delta",
+          "Floor": 7,
+          "members": [
+            {
+              "@id": "emp-4-4-1",
+              "team": "team-4-4",
+              "Name": "Ivana Petrovic",
+              "Age": 52,
+              "Salary": 4885.78,
+              "Hired": "2016-06-20",
+              "Email": "ivana.petrovic441@acme.example"
+            },
+            {
+              "@id": "emp-4-4-2",
+              "team": "team-4-4",
+              "manager": "emp-4-4-1",
+              "Name": "Maja Milenkovic",
+              "Age": 27,
+              "Salary": 5244.0,
+              "Hired": "2020-06-21",
+              "Email": "maja.milenkovic442@acme.example"
+            },
+            {
+              "@id": "emp-4-4-3",
+              "team": "team-4-4",
+              "manager": "emp-4-4-1",
+              "Name": "Danilo Kovacevic",
+              "Age": 24,
+              "Salary": 4049.04,
+              "Hired": "2015-11-22",
+              "Email": "danilo.kovacevic443@acme.example"
+            },
+            {
+              "@id": "emp-4-4-4",
+              "team": "team-4-4",
+              "manager": "emp-4-4-1",
+              "Name": "Petar Markovic",
+              "Age": 27,
+              "Salary": 3113.25,
+              "Hired": "2011-11-23",
+              "Email": "petar.markovic444@acme.example"
+            },
+            {
+              "@id": "emp-4-4-5",
+              "team": "team-4-4",
+              "manager": "emp-4-4-1",
+              "Name": "Nikola Pavlovic",
+              "Age": 32,
+              "Salary": 4439.41,
+              "Hired": "2008-01-11",
+              "Email": "nikola.pavlovic445@acme.example"
+            },
+            {
+              "@id": "emp-4-4-6",
+              "team": "team-4-4",
+              "manager": "emp-4-4-1",
+              "Name": "Marko Djordjevic",
+              "Age": 44,
+              "Salary": 2811.69,
+              "Hired": "2012-04-17",
+              "Email": "marko.djordjevic446@acme.example"
+            },
+            {
+              "@id": "emp-4-4-7",
+              "team": "team-4-4",
+              "manager": "emp-4-4-1",
+              "Name": "Vuk Popovic",
+              "Age": 33,
+              "Salary": 1766.92,
+              "Hired": "2010-10-28",
+              "Email": "vuk.popovic447@acme.example"
+            },
+            {
+              "@id": "emp-4-4-8",
+              "team": "team-4-4",
+              "manager": "emp-4-4-1",
+              "Name": "Maja Popovic",
+              "Age": 37,
+              "Salary": 3438.1,
+              "Hired": "2012-04-15",
+              "Email": "maja.popovic448@acme.example"
+            }
+          ]
+        },
+        {
+          "@id": "team-4-5",
+          "department": "dept-4",
+          "lead": "emp-4-5-1",
+          "Name": "Finance Epsilon",
+          "Floor": 5,
+          "members": [
+            {
+              "@id": "emp-4-5-1",
+              "team": "team-4-5",
+              "Name": "Katarina Djordjevic",
+              "Age": 22,
+              "Salary": 5484.43,
+              "Hired": "2022-05-22",
+              "Email": "katarina.djordjevic451@acme.example"
+            },
+            {
+              "@id": "emp-4-5-2",
+              "team": "team-4-5",
+              "manager": "emp-4-5-1",
+              "Name": "Stefan Petrovic",
+              "Age": 50,
+              "Salary": 5720.7,
+              "Hired": "2017-11-14",
+              "Email": "stefan.petrovic452@acme.example"
+            },
+            {
+              "@id": "emp-4-5-3",
+              "team": "team-4-5",
+              "manager": "emp-4-5-1",
+              "Name": "Teodora Pavlovic",
+              "Age": 41,
+              "Salary": 1916.01,
+              "Hired": "2020-08-04",
+              "Email": "teodora.pavlovic453@acme.example"
+            },
+            {
+              "@id": "emp-4-5-4",
+              "team": "team-4-5",
+              "manager": "emp-4-5-1",
+              "Name": "Luka Ilic",
+              "Age": 58,
+              "Salary": 2730.69,
+              "Hired": "2017-12-10",
+              "Email": "luka.ilic454@acme.example"
+            },
+            {
+              "@id": "emp-4-5-5",
+              "team": "team-4-5",
+              "manager": "emp-4-5-1",
+              "Name": "Ana Milenkovic",
+              "Age": 47,
+              "Salary": 2299.85,
+              "Hired": "2009-10-24",
+              "Email": "ana.milenkovic455@acme.example"
+            },
+            {
+              "@id": "emp-4-5-6",
+              "team": "team-4-5",
+              "manager": "emp-4-5-1",
+              "Name": "Danilo Djordjevic",
+              "Age": 36,
+              "Salary": 3996.03,
+              "Hired": "2019-04-21",
+              "Email": "danilo.djordjevic456@acme.example"
+            },
+            {
+              "@id": "emp-4-5-7",
+              "team": "team-4-5",
+              "manager": "emp-4-5-1",
+              "Name": "Milica Popovic",
+              "Age": 38,
+              "Salary": 4356.6,
+              "Hired": "2012-11-04",
+              "Email": "milica.popovic457@acme.example"
+            },
+            {
+              "@id": "emp-4-5-8",
+              "team": "team-4-5",
+              "manager": "emp-4-5-1",
+              "Name": "Marko Djordjevic",
+              "Age": 50,
+              "Salary": 1070.16,
+              "Hired": "2019-12-05",
+              "Email": "marko.djordjevic458@acme.example"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "@id": "dept-5",
+      "company": "company",
+      "Name": "Support",
+      "Budget": 362240.08,
+      "teams": [
+        {
+          "@id": "team-5-1",
+          "department": "dept-5",
+          "lead": "emp-5-1-1",
+          "Name": "Support Alpha",
+          "Floor": 5,
+          "members": [
+            {
+              "@id": "emp-5-1-1",
+              "team": "team-5-1",
+              "Name": "Sara Savic",
+              "Age": 48,
+              "Salary": 1795.76,
+              "Hired": "2012-09-12",
+              "Email": "sara.savic511@acme.example"
+            },
+            {
+              "@id": "emp-5-1-2",
+              "team": "team-5-1",
+              "manager": "emp-5-1-1",
+              "Name": "Teodora Nikolic",
+              "Age": 38,
+              "Salary": 5561.65,
+              "Hired": "2023-05-24",
+              "Email": "teodora.nikolic512@acme.example"
+            },
+            {
+              "@id": "emp-5-1-3",
+              "team": "team-5-1",
+              "manager": "emp-5-1-1",
+              "Name": "Sara Petrovic",
+              "Age": 51,
+              "Salary": 5810.76,
+              "Hired": "2012-04-28",
+              "Email": "sara.petrovic513@acme.example"
+            },
+            {
+              "@id": "emp-5-1-4",
+              "team": "team-5-1",
+              "manager": "emp-5-1-1",
+              "Name": "Maja Kovacevic",
+              "Age": 45,
+              "Salary": 1360.54,
+              "Hired": "2020-01-09",
+              "Email": "maja.kovacevic514@acme.example"
+            },
+            {
+              "@id": "emp-5-1-5",
+              "team": "team-5-1",
+              "manager": "emp-5-1-1",
+              "Name": "Nikola Pavlovic",
+              "Age": 45,
+              "Salary": 4331.42,
+              "Hired": "2016-10-13",
+              "Email": "nikola.pavlovic515@acme.example"
+            },
+            {
+              "@id": "emp-5-1-6",
+              "team": "team-5-1",
+              "manager": "emp-5-1-1",
+              "Name": "Filip Petrovic",
+              "Age": 36,
+              "Salary": 3304.53,
+              "Hired": "2018-10-08",
+              "Email": "filip.petrovic516@acme.example"
+            },
+            {
+              "@id": "emp-5-1-7",
+              "team": "team-5-1",
+              "manager": "emp-5-1-1",
+              "Name": "Jelena Milenkovic",
+              "Age": 51,
+              "Salary": 5537.88,
+              "Hired": "2017-11-14",
+              "Email": "jelena.milenkovic517@acme.example"
+            },
+            {
+              "@id": "emp-5-1-8",
+              "team": "team-5-1",
+              "manager": "emp-5-1-1",
+              "Name": "Nikola Nikolic",
+              "Age": 24,
+              "Salary": 5725.93,
+              "Hired": "2017-08-04",
+              "Email": "nikola.nikolic518@acme.example"
+            }
+          ]
+        },
+        {
+          "@id": "team-5-2",
+          "department": "dept-5",
+          "lead": "emp-5-2-1",
+          "Name": "Support Beta",
+          "Floor": 2,
+          "members": [
+            {
+              "@id": "emp-5-2-1",
+              "team": "team-5-2",
+              "Name": "Luka Kovacevic",
+              "Age": 30,
+              "Salary": 2882.09,
+              "Hired": "2019-11-24",
+              "Email": "luka.kovacevic521@acme.example"
+            },
+            {
+              "@id": "emp-5-2-2",
+              "team": "team-5-2",
+              "manager": "emp-5-2-1",
+              "Name": "Vuk Popovic",
+              "Age": 31,
+              "Salary": 5415.61,
+              "Hired": "2011-08-20",
+              "Email": "vuk.popovic522@acme.example"
+            },
+            {
+              "@id": "emp-5-2-3",
+              "team": "team-5-2",
+              "manager": "emp-5-2-1",
+              "Name": "Vuk Djordjevic",
+              "Age": 24,
+              "Salary": 4420.43,
+              "Hired": "2014-08-15",
+              "Email": "vuk.djordjevic523@acme.example"
+            },
+            {
+              "@id": "emp-5-2-4",
+              "team": "team-5-2",
+              "manager": "emp-5-2-1",
+              "Name": "Luka Stojanovic",
+              "Age": 28,
+              "Salary": 5902.73,
+              "Hired": "2019-09-21",
+              "Email": "luka.stojanovic524@acme.example"
+            },
+            {
+              "@id": "emp-5-2-5",
+              "team": "team-5-2",
+              "manager": "emp-5-2-1",
+              "Name": "Filip Jovanovic",
+              "Age": 47,
+              "Salary": 2307.0,
+              "Hired": "2011-08-03",
+              "Email": "filip.jovanovic525@acme.example"
+            },
+            {
+              "@id": "emp-5-2-6",
+              "team": "team-5-2",
+              "manager": "emp-5-2-1",
+              "Name": "Milica Milenkovic",
+              "Age": 60,
+              "Salary": 5852.58,
+              "Hired": "2009-06-08",
+              "Email": "milica.milenkovic526@acme.example"
+            },
+            {
+              "@id": "emp-5-2-7",
+              "team": "team-5-2",
+              "manager": "emp-5-2-1",
+              "Name": "Ivana Popovic",
+              "Age": 35,
+              "Salary": 1249.91,
+              "Hired": "2014-10-07",
+              "Email": "ivana.popovic527@acme.example"
+            },
+            {
+              "@id": "emp-5-2-8",
+              "team": "team-5-2",
+              "manager": "emp-5-2-1",
+              "Name": "Luka Stojanovic",
+              "Age": 31,
+              "Salary": 4922.08,
+              "Hired": "2008-05-28",
+              "Email": "luka.stojanovic528@acme.example"
+            }
+          ]
+        },
+        {
+          "@id": "team-5-3",
+          "department": "dept-5",
+          "lead": "emp-5-3-1",
+          "Name": "Support Gamma",
+          "Floor": 3,
+          "members": [
+            {
+              "@id": "emp-5-3-1",
+              "team": "team-5-3",
+              "Name": "Ivana Kovacevic",
+              "Age": 38,
+              "Salary": 4972.42,
+              "Hired": "2011-11-28",
+              "Email": "ivana.kovacevic531@acme.example"
+            },
+            {
+              "@id": "emp-5-3-2",
+              "team": "team-5-3",
+              "manager": "emp-5-3-1",
+              "Name": "Ana Nikolic",
+              "Age": 22,
+              "Salary": 2727.04,
+              "Hired": "2015-10-11",
+              "Email": "ana.nikolic532@acme.example"
+            },
+            {
+              "@id": "emp-5-3-3",
+              "team": "team-5-3",
+              "manager": "emp-5-3-1",
+              "Name": "Ana Nikolic",
+              "Age": 38,
+              "Salary": 1167.23,
+              "Hired": "2021-09-04",
+              "Email": "ana.nikolic533@acme.example"
+            },
+            {
+              "@id": "emp-5-3-4",
+              "team": "team-5-3",
+              "manager": "emp-5-3-1",
+              "Name": "Jelena Pavlovic",
+              "Age": 50,
+              "Salary": 4867.89,
+              "Hired": "2024-10-04",
+              "Email": "jelena.pavlovic534@acme.example"
+            },
+            {
+              "@id": "emp-5-3-5",
+              "team": "team-5-3",
+              "manager": "emp-5-3-1",
+              "Name": "Katarina Kovacevic",
+              "Age": 36,
+              "Salary": 5721.62,
+              "Hired": "2009-12-26",
+              "Email": "katarina.kovacevic535@acme.example"
+            },
+            {
+              "@id": "emp-5-3-6",
+              "team": "team-5-3",
+              "manager": "emp-5-3-1",
+              "Name": "Petar Pavlovic",
+              "Age": 23,
+              "Salary": 1210.21,
+              "Hired": "2023-07-14",
+              "Email": "petar.pavlovic536@acme.example"
+            },
+            {
+              "@id": "emp-5-3-7",
+              "team": "team-5-3",
+              "manager": "emp-5-3-1",
+              "Name": "Nikola Pavlovic",
+              "Age": 50,
+              "Salary": 1274.8,
+              "Hired": "2010-06-20",
+              "Email": "nikola.pavlovic537@acme.example"
+            },
+            {
+              "@id": "emp-5-3-8",
+              "team": "team-5-3",
+              "manager": "emp-5-3-1",
+              "Name": "Ivana Petrovic",
+              "Age": 30,
+              "Salary": 2302.58,
+              "Hired": "2018-07-20",
+              "Email": "ivana.petrovic538@acme.example"
+            }
+          ]
+        },
+        {
+          "@id": "team-5-4",
+          "department": "dept-5",
+          "lead": "emp-5-4-1",
+          "Name": "Support Delta",
+          "Floor": 5,
+          "members": [
+            {
+              "@id": "emp-5-4-1",
+              "team": "team-5-4",
+              "Name": "Katarina Kovacevic",
+              "Age": 60,
+              "Salary": 3094.02,
+              "Hired": "2011-11-21",
+              "Email": "katarina.kovacevic541@acme.example"
+            },
+            {
+              "@id": "emp-5-4-2",
+              "team": "team-5-4",
+              "manager": "emp-5-4-1",
+              "Name": "Milica Ilic",
+              "Age": 50,
+              "Salary": 5429.26,
+              "Hired": "2021-06-27",
+              "Email": "milica.ilic542@acme.example"
+            },
+            {
+              "@id": "emp-5-4-3",
+              "team": "team-5-4",
+              "manager": "emp-5-4-1",
+              "Name": "Katarina Ilic",
+              "Age": 48,
+              "Salary": 4621.02,
+              "Hired": "2018-07-11",
+              "Email": "katarina.ilic543@acme.example"
+            },
+            {
+              "@id": "emp-5-4-4",
+              "team": "team-5-4",
+              "manager": "emp-5-4-1",
+              "Name": "Teodora Stojanovic",
+              "Age": 31,
+              "Salary": 4402.79,
+              "Hired": "2023-02-03",
+              "Email": "teodora.stojanovic544@acme.example"
+            },
+            {
+              "@id": "emp-5-4-5",
+              "team": "team-5-4",
+              "manager": "emp-5-4-1",
+              "Name": "Jelena Petrovic",
+              "Age": 49,
+              "Salary": 1392.48,
+              "Hired": "2019-03-18",
+              "Email": "jelena.petrovic545@acme.example"
+            },
+            {
+              "@id": "emp-5-4-6",
+              "team": "team-5-4",
+              "manager": "emp-5-4-1",
+              "Name": "Marko Popovic",
+              "Age": 57,
+              "Salary": 3764.59,
+              "Hired": "2011-07-12",
+              "Email": "marko.popovic546@acme.example"
+            },
+            {
+              "@id": "emp-5-4-7",
+              "team": "team-5-4",
+              "manager": "emp-5-4-1",
+              "Name": "Vuk Savic",
+              "Age": 25,
+              "Salary": 5838.83,
+              "Hired": "2017-06-04",
+              "Email": "vuk.savic547@acme.example"
+            },
+            {
+              "@id": "emp-5-4-8",
+              "team": "team-5-4",
+              "manager": "emp-5-4-1",
+              "Name": "Milica Nikolic",
+              "Age": 52,
+              "Salary": 2043.65,
+              "Hired": "2011-06-28",
+              "Email": "milica.nikolic548@acme.example"
+            }
+          ]
+        },
+        {
+          "@id": "team-5-5",
+          "department": "dept-5",
+          "lead": "emp-5-5-1",
+          "Name": "Support Epsilon",
+          "Floor": 6,
+          "members": [
+            {
+              "@id": "emp-5-5-1",
+              "team": "team-5-5",
+              "Name": "Nikola Djordjevic",
+              "Age": 58,
+              "Salary": 2053.41,
+              "Hired": "2021-09-25",
+              "Email": "nikola.djordjevic551@acme.example"
+            },
+            {
+              "@id": "emp-5-5-2",
+              "team": "team-5-5",
+              "manager": "emp-5-5-1",
+              "Name": "Ana Popovic",
+              "Age": 39,
+              "Salary": 1047.66,
+              "Hired": "2016-12-25",
+              "Email": "ana.popovic552@acme.example"
+            },
+            {
+              "@id": "emp-5-5-3",
+              "team": "team-5-5",
+              "manager": "emp-5-5-1",
+              "Name": "Petar Stojanovic",
+              "Age": 44,
+              "Salary": 931.14,
+              "Hired": "2012-10-22",
+              "Email": "petar.stojanovic553@acme.example"
+            },
+            {
+              "@id": "emp-5-5-4",
+              "team": "team-5-5",
+              "manager": "emp-5-5-1",
+              "Name": "Maja Petrovic",
+              "Age": 31,
+              "Salary": 4678.94,
+              "Hired": "2008-02-24",
+              "Email": "maja.petrovic554@acme.example"
+            },
+            {
+              "@id": "emp-5-5-5",
+              "team": "team-5-5",
+              "manager": "emp-5-5-1",
+              "Name": "Milica Ilic",
+              "Age": 48,
+              "Salary": 3213.59,
+              "Hired": "2013-06-10",
+              "Email": "milica.ilic555@acme.example"
+            },
+            {
+              "@id": "emp-5-5-6",
+              "team": "team-5-5",
+              "manager": "emp-5-5-1",
+              "Name": "Sara Popovic",
+              "Age": 60,
+              "Salary": 1333.28,
+              "Hired": "2009-03-06",
+              "Email": "sara.popovic556@acme.example"
+            },
+            {
+              "@id": "emp-5-5-7",
+              "team": "team-5-5",
+              "manager": "emp-5-5-1",
+              "Name": "Marko Milenkovic",
+              "Age": 27,
+              "Salary": 2287.72,
+              "Hired": "2021-08-20",
+              "Email": "marko.milenkovic557@acme.example"
+            },
+            {
+              "@id": "emp-5-5-8",
+              "team": "team-5-5",
+              "manager": "emp-5-5-1",
+              "Name": "Katarina Ilic",
+              "Age": 39,
+              "Salary": 1999.4,
+              "Hired": "2024-02-12",
+              "Email": "katarina.ilic558@acme.example"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "@id": "dept-6",
+      "company": "company",
+      "Name": "Research",
+      "Budget": 973844.54,
+      "teams": [
+        {
+          "@id": "team-6-1",
+          "department": "dept-6",
+          "lead": "emp-6-1-1",
+          "Name": "Research Alpha",
+          "Floor": 5,
+          "members": [
+            {
+              "@id": "emp-6-1-1",
+              "team": "team-6-1",
+              "Name": "Danilo Kovacevic",
+              "Age": 41,
+              "Salary": 1131.63,
+              "Hired": "2020-10-02",
+              "Email": "danilo.kovacevic611@acme.example"
+            },
+            {
+              "@id": "emp-6-1-2",
+              "team": "team-6-1",
+              "manager": "emp-6-1-1",
+              "Name": "Ana Markovic",
+              "Age": 41,
+              "Salary": 5721.15,
+              "Hired": "2012-05-10",
+              "Email": "ana.markovic612@acme.example"
+            },
+            {
+              "@id": "emp-6-1-3",
+              "team": "team-6-1",
+              "manager": "emp-6-1-1",
+              "Name": "Sara Petrovic",
+              "Age": 22,
+              "Salary": 3436.67,
+              "Hired": "2021-03-05",
+              "Email": "sara.petrovic613@acme.example"
+            },
+            {
+              "@id": "emp-6-1-4",
+              "team": "team-6-1",
+              "manager": "emp-6-1-1",
+              "Name": "Maja Kovacevic",
+              "Age": 36,
+              "Salary": 3451.34,
+              "Hired": "2019-02-13",
+              "Email": "maja.kovacevic614@acme.example"
+            },
+            {
+              "@id": "emp-6-1-5",
+              "team": "team-6-1",
+              "manager": "emp-6-1-1",
+              "Name": "Marko Ilic",
+              "Age": 23,
+              "Salary": 3244.75,
+              "Hired": "2010-06-19",
+              "Email": "marko.ilic615@acme.example"
+            },
+            {
+              "@id": "emp-6-1-6",
+              "team": "team-6-1",
+              "manager": "emp-6-1-1",
+              "Name": "Vuk Popovic",
+              "Age": 47,
+              "Salary": 4518.44,
+              "Hired": "2021-05-04",
+              "Email": "vuk.popovic616@acme.example"
+            },
+            {
+              "@id": "emp-6-1-7",
+              "team": "team-6-1",
+              "manager": "emp-6-1-1",
+              "Name": "Maja Jovanovic",
+              "Age": 42,
+              "Salary": 1776.55,
+              "Hired": "2022-12-12",
+              "Email": "maja.jovanovic617@acme.example"
+            },
+            {
+              "@id": "emp-6-1-8",
+              "team": "team-6-1",
+              "manager": "emp-6-1-1",
+              "Name": "Jelena Ilic",
+              "Age": 28,
+              "Salary": 2140.91,
+              "Hired": "2020-09-03",
+              "Email": "jelena.ilic618@acme.example"
+            }
+          ]
+        },
+        {
+          "@id": "team-6-2",
+          "department": "dept-6",
+          "lead": "emp-6-2-1",
+          "Name": "Research Beta",
+          "Floor": 7,
+          "members": [
+            {
+              "@id": "emp-6-2-1",
+              "team": "team-6-2",
+              "Name": "Petar Savic",
+              "Age": 43,
+              "Salary": 2030.02,
+              "Hired": "2013-02-17",
+              "Email": "petar.savic621@acme.example"
+            },
+            {
+              "@id": "emp-6-2-2",
+              "team": "team-6-2",
+              "manager": "emp-6-2-1",
+              "Name": "Nikola Kovacevic",
+              "Age": 54,
+              "Salary": 1888.91,
+              "Hired": "2019-06-24",
+              "Email": "nikola.kovacevic622@acme.example"
+            },
+            {
+              "@id": "emp-6-2-3",
+              "team": "team-6-2",
+              "manager": "emp-6-2-1",
+              "Name": "Ivana Markovic",
+              "Age": 28,
+              "Salary": 1646.87,
+              "Hired": "2014-03-20",
+              "Email": "ivana.markovic623@acme.example"
+            },
+            {
+              "@id": "emp-6-2-4",
+              "team": "team-6-2",
+              "manager": "emp-6-2-1",
+              "Name": "Ivana Milenkovic",
+              "Age": 26,
+              "Salary": 1803.45,
+              "Hired": "2023-08-25",
+              "Email": "ivana.milenkovic624@acme.example"
+            },
+            {
+              "@id": "emp-6-2-5",
+              "team": "team-6-2",
+              "manager": "emp-6-2-1",
+              "Name": "Katarina Milenkovic",
+              "Age": 58,
+              "Salary": 4179.26,
+              "Hired": "2018-11-11",
+              "Email": "katarina.milenkovic625@acme.example"
+            },
+            {
+              "@id": "emp-6-2-6",
+              "team": "team-6-2",
+              "manager": "emp-6-2-1",
+              "Name": "Ivana Pavlovic",
+              "Age": 26,
+              "Salary": 3291.5,
+              "Hired": "2017-05-19",
+              "Email": "ivana.pavlovic626@acme.example"
+            },
+            {
+              "@id": "emp-6-2-7",
+              "team": "team-6-2",
+              "manager": "emp-6-2-1",
+              "Name": "Marko Stojanovic",
+              "Age": 54,
+              "Salary": 1278.37,
+              "Hired": "2022-08-02",
+              "Email": "marko.stojanovic627@acme.example"
+            },
+            {
+              "@id": "emp-6-2-8",
+              "team": "team-6-2",
+              "manager": "emp-6-2-1",
+              "Name": "Marko Stojanovic",
+              "Age": 40,
+              "Salary": 1291.33,
+              "Hired": "2010-10-20",
+              "Email": "marko.stojanovic628@acme.example"
+            }
+          ]
+        },
+        {
+          "@id": "team-6-3",
+          "department": "dept-6",
+          "lead": "emp-6-3-1",
+          "Name": "Research Gamma",
+          "Floor": 7,
+          "members": [
+            {
+              "@id": "emp-6-3-1",
+              "team": "team-6-3",
+              "Name": "Katarina Popovic",
+              "Age": 57,
+              "Salary": 5766.58,
+              "Hired": "2009-08-26",
+              "Email": "katarina.popovic631@acme.example"
+            },
+            {
+              "@id": "emp-6-3-2",
+              "team": "team-6-3",
+              "manager": "emp-6-3-1",
+              "Name": "Milica Stojanovic",
+              "Age": 60,
+              "Salary": 3325.71,
+              "Hired": "2012-01-15",
+              "Email": "milica.stojanovic632@acme.example"
+            },
+            {
+              "@id": "emp-6-3-3",
+              "team": "team-6-3",
+              "manager": "emp-6-3-1",
+              "Name": "Nikola Stojanovic",
+              "Age": 27,
+              "Salary": 3473.2,
+              "Hired": "2013-01-08",
+              "Email": "nikola.stojanovic633@acme.example"
+            },
+            {
+              "@id": "emp-6-3-4",
+              "team": "team-6-3",
+              "manager": "emp-6-3-1",
+              "Name": "Katarina Pavlovic",
+              "Age": 55,
+              "Salary": 3566.01,
+              "Hired": "2013-06-12",
+              "Email": "katarina.pavlovic634@acme.example"
+            },
+            {
+              "@id": "emp-6-3-5",
+              "team": "team-6-3",
+              "manager": "emp-6-3-1",
+              "Name": "Petar Ilic",
+              "Age": 48,
+              "Salary": 4849.77,
+              "Hired": "2009-11-21",
+              "Email": "petar.ilic635@acme.example"
+            },
+            {
+              "@id": "emp-6-3-6",
+              "team": "team-6-3",
+              "manager": "emp-6-3-1",
+              "Name": "Sara Petrovic",
+              "Age": 43,
+              "Salary": 1381.98,
+              "Hired": "2020-05-09",
+              "Email": "sara.petrovic636@acme.example"
+            },
+            {
+              "@id": "emp-6-3-7",
+              "team": "team-6-3",
+              "manager": "emp-6-3-1",
+              "Name": "Ivana Stojanovic",
+              "Age": 27,
+              "Salary": 3871.97,
+              "Hired": "2012-06-10",
+              "Email": "ivana.stojanovic637@acme.example"
+            },
+            {
+              "@id": "emp-6-3-8",
+              "team": "team-6-3",
+              "manager": "emp-6-3-1",
+              "Name": "Maja Nikolic",
+              "Age": 60,
+              "Salary": 4515.05,
+              "Hired": "2010-05-18",
+              "Email": "maja.nikolic638@acme.example"
+            }
+          ]
+        },
+        {
+          "@id": "team-6-4",
+          "department": "dept-6",
+          "lead": "emp-6-4-1",
+          "Name": "Research Delta",
+          "Floor": 7,
+          "members": [
+            {
+              "@id": "emp-6-4-1",
+              "team": "team-6-4",
+              "Name": "Sara Nikolic",
+              "Age": 55,
+              "Salary": 1376.61,
+              "Hired": "2021-09-12",
+              "Email": "sara.nikolic641@acme.example"
+            },
+            {
+              "@id": "emp-6-4-2",
+              "team": "team-6-4",
+              "manager": "emp-6-4-1",
+              "Name": "Ana Stojanovic",
+              "Age": 41,
+              "Salary": 1819.34,
+              "Hired": "2014-06-25",
+              "Email": "ana.stojanovic642@acme.example"
+            },
+            {
+              "@id": "emp-6-4-3",
+              "team": "team-6-4",
+              "manager": "emp-6-4-1",
+              "Name": "Danilo Markovic",
+              "Age": 36,
+              "Salary": 5999.88,
+              "Hired": "2012-02-10",
+              "Email": "danilo.markovic643@acme.example"
+            },
+            {
+              "@id": "emp-6-4-4",
+              "team": "team-6-4",
+              "manager": "emp-6-4-1",
+              "Name": "Nikola Kovacevic",
+              "Age": 56,
+              "Salary": 5159.11,
+              "Hired": "2024-01-22",
+              "Email": "nikola.kovacevic644@acme.example"
+            },
+            {
+              "@id": "emp-6-4-5",
+              "team": "team-6-4",
+              "manager": "emp-6-4-1",
+              "Name": "Sara Popovic",
+              "Age": 30,
+              "Salary": 3945.96,
+              "Hired": "2012-03-06",
+              "Email": "sara.popovic645@acme.example"
+            },
+            {
+              "@id": "emp-6-4-6",
+              "team": "team-6-4",
+              "manager": "emp-6-4-1",
+              "Name": "Stefan Savic",
+              "Age": 50,
+              "Salary": 1122.83,
+              "Hired": "2019-11-24",
+              "Email": "stefan.savic646@acme.example"
+            },
+            {
+              "@id": "emp-6-4-7",
+              "team": "team-6-4",
+              "manager": "emp-6-4-1",
+              "Name": "Luka Pavlovic",
+              "Age": 40,
+              "Salary": 4737.19,
+              "Hired": "2022-04-18",
+              "Email": "luka.pavlovic647@acme.example"
+            },
+            {
+              "@id": "emp-6-4-8",
+              "team": "team-6-4",
+              "manager": "emp-6-4-1",
+              "Name": "Luka Djordjevic",
+              "Age": 52,
+              "Salary": 5510.27,
+              "Hired": "2014-06-22",
+              "Email": "luka.djordjevic648@acme.example"
+            }
+          ]
+        },
+        {
+          "@id": "team-6-5",
+          "department": "dept-6",
+          "lead": "emp-6-5-1",
+          "Name": "Research Epsilon",
+          "Floor": 8,
+          "members": [
+            {
+              "@id": "emp-6-5-1",
+              "team": "team-6-5",
+              "Name": "Katarina Djordjevic",
+              "Age": 46,
+              "Salary": 3464.82,
+              "Hired": "2021-03-27",
+              "Email": "katarina.djordjevic651@acme.example"
+            },
+            {
+              "@id": "emp-6-5-2",
+              "team": "team-6-5",
+              "manager": "emp-6-5-1",
+              "Name": "Milica Popovic",
+              "Age": 30,
+              "Salary": 5352.31,
+              "Hired": "2009-11-16",
+              "Email": "milica.popovic652@acme.example"
+            },
+            {
+              "@id": "emp-6-5-3",
+              "team": "team-6-5",
+              "manager": "emp-6-5-1",
+              "Name": "Filip Kovacevic",
+              "Age": 28,
+              "Salary": 4528.14,
+              "Hired": "2024-02-10",
+              "Email": "filip.kovacevic653@acme.example"
+            },
+            {
+              "@id": "emp-6-5-4",
+              "team": "team-6-5",
+              "manager": "emp-6-5-1",
+              "Name": "Jelena Nikolic",
+              "Age": 39,
+              "Salary": 3191.53,
+              "Hired": "2024-03-27",
+              "Email": "jelena.nikolic654@acme.example"
+            },
+            {
+              "@id": "emp-6-5-5",
+              "team": "team-6-5",
+              "manager": "emp-6-5-1",
+              "Name": "Vuk Petrovic",
+              "Age": 36,
+              "Salary": 5065.19,
+              "Hired": "2019-01-14",
+              "Email": "vuk.petrovic655@acme.example"
+            },
+            {
+              "@id": "emp-6-5-6",
+              "team": "team-6-5",
+              "manager": "emp-6-5-1",
+              "Name": "Marko Ilic",
+              "Age": 54,
+              "Salary": 2807.2,
+              "Hired": "2020-02-12",
+              "Email": "marko.ilic656@acme.example"
+            },
+            {
+              "@id": "emp-6-5-7",
+              "team": "team-6-5",
+              "manager": "emp-6-5-1",
+              "Name": "Luka Jovanovic",
+              "Age": 42,
+              "Salary": 5647.21,
+              "Hired": "2018-03-05",
+              "Email": "luka.jovanovic657@acme.example"
+            },
+            {
+              "@id": "emp-6-5-8",
+              "team": "team-6-5",
+              "manager": "emp-6-5-1",
+              "Name": "Marko Djordjevic",
+              "Age": 52,
+              "Salary": 4449.97,
+              "Hired": "2012-12-16",
+              "Email": "marko.djordjevic658@acme.example"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
