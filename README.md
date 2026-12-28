@@ -14,7 +14,7 @@ Platforma za vizualizaciju struktura tipa graf, zasnovana na plugin arhitekturi 
 |---|---|---|
 | `api` | `graph_api` | Model grafa (`Node`, `Edge`, `Graph`) i apstrakcije plugin-a (`DataSourcePlugin`, `VisualizerPlugin`) |
 | `platform` | `graph_platform` | `PluginLoader`, `GraphService`, pretraga i filtriranje grafa |
-| `data_source_plugin-1`, `data_source_plugin-2` | | Data source plugin-i |
+| `data_source_json`, `data_source_plugin-2` | | Data source plugin-i |
 | `simple_visualizer`, `block_visualizer` | | Visualizer plugin-i |
 | `graph_explorer` | | Django aplikacija |
 
@@ -49,7 +49,7 @@ cd Graph-explorer
 python3 -m venv venv
 source venv/bin/activate
 pip install -r requirements.txt
-for d in api platform data_source_plugin-1 data_source_plugin-2 simple_visualizer block_visualizer; do pip install ./$d; done
+for d in api platform data_source_json data_source_plugin-2 simple_visualizer block_visualizer; do pip install ./$d; done
 ```
 
 Redosled instalacije je bitan: `api` mora biti prvi, jer sve ostale komponente zavise od njega.
